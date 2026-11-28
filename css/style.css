@@ -85,6 +85,9 @@ article > h1, article > h2 {
   border-bottom-color: #8e8e8e;
   text-decoration: none;
 }
+/* Keywords in the bio. Body copy is weight 300, so the browser's default
+   "bolder" only reaches 400; 500 matches the name and the paper titles. */
+.bio b { font-weight: 500; }
 
 /* ---- Contact row --------------------------------------------------- */
 .contact a, .contact a:hover, .contact a:visited { color: var(--text-muted); }
