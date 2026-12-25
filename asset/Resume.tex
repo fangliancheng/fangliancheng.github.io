@@ -8,8 +8,10 @@
 \documentclass[11pt,a4paper,calibri]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
 
 % modern themes
-\moderncvstyle{banking}                            % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
+% note: \moderncvcolor must come before \moderncvstyle, because newer moderncv (2.4.1+) fixes the name and section colours when the style is loaded
 \moderncvcolor{blue}                                % color options 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+\moderncvstyle{banking}                            % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\colorlet{firstnamecolor}{color1}                  % newer moderncv prints the first name in a lighter tint; keep the whole name in one colour (no effect on older versions)
 %\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
 %\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
 
@@ -98,9 +100,14 @@
 
 \section{Professional Experience}
 
-\cventry{May 2026 -- Sep 2026}{Applied Scientist Intern}{Amazon AGI Foundations}{Santa Clara, CA}{}{%
+\cventry{Nov 2026 -- Present}{Applied Scientist Intern}{Amazon AGI Foundations}{Santa Clara, CA}{}{%
+\cvitem{}{Research on LLM post-training recipes.}
+}
+
+% second stint at the same company: empty company / location, so the header line is not repeated
+\cventry{May 2026 -- Sep 2026}{Applied Scientist Intern}{}{}{}{%
 \cvitem{}{Research on recurrent-depth (looped) diffusion language models.}
-} 
+}
 
 \cventry{Feb 2025 -- April 2025}{Research Intern}{Bosch Center for Artificial Intelligence}{Sunnyvale, CA}{}{%
 \cvitem{}{Research on Multimodal Large Language Models for visual grounding.}
@@ -115,14 +122,14 @@
 \begin{enumerate}
 \item $\textbf{Liancheng Fang}^\ast$, $\textrm{Zhuowei Li}^\ast$, $\textrm{Youngeun Kim}$, $\textrm{Tianchen Zhao}$, $\textrm{Rajat Koner}$, \textrm{Jiaye Wu}, \textrm{Linghan Xu}, \textrm{Xuanbai Chen}, \textrm{Xiang Xu}, \textrm{Zheng Zhang}, \textrm{Jakub Zablocki}, \textrm{Nishant Sankaran}, \textrm{Yifan Xing}.
 ALoDLM: Adaptively Looped Diffusion Language Models.
-\textit{Arxiv 2026} \href{https://arxiv.org/abs/2610.04198}{\textcolor{color1}{[PDF]}}\href{https://github.com/amazon-science/ALoDLM}{\textcolor{color1}{[Code]}}  
+\textit{ICLR 2027 (International Conference on Learning Representations)} \href{https://arxiv.org/abs/2610.04198}{\textcolor{color1}{[PDF]}} \href{https://github.com/amazon-science/ALoDLM}{\textcolor{color1}{[Code]}}  
 
 
 \item $\textbf{Liancheng Fang}$, $\textrm{Aiwei Liu}$, $\textrm{Henry Peng Zou}$, $\textrm{Yankai Chen}$, $\textrm{Enze Ma}$, \textrm{Leyi Pan}, \textrm{Chunyu Miao}, \textrm{Wei-Chieh Huang}, \textrm{Xue Liu}, \textrm{Philip S. Yu}. 
 Locally Confident, Globally Stuck: The Quality-Exploration Dilemma in Diffusion Language Models.
 \textit{COLM 2026 (Conference on Language Modeling)} \href{https://arxiv.org/abs/2604.00375}{\textcolor{color1}{[PDF]}} 
 
-\item $\textrm{Leyi Pan}$, $\textrm{Shuchang Tao}$, $\textrm{Yunpeng Zhai}$, $\textrm{Zheyu Fu}$, $\textbf{ Liancheng Fang}$, \textrm{Minghua He}, \textrm{Lingzhe Zhang}, \textrm{Zhaoyang Liu}, \textrm{Bolin Ding}, \textrm{Aiwei Liu}, \textrm{Lijie Wen}. 
+\item $\textrm{Leyi Pan}$, $\textrm{Shuchang Tao}$, $\textrm{Yunpeng Zhai}$, $\textrm{Zheyu Fu}$, $\textbf{Liancheng Fang}$, \textrm{Minghua He}, \textrm{Lingzhe Zhang}, \textrm{Zhaoyang Liu}, \textrm{Bolin Ding}, \textrm{Aiwei Liu}, \textrm{Lijie Wen}. 
 d-TreeRPO: Towards More Reliable Policy Optimization for Diffusion Language Models.
 \textit{ACL 2026 (Association for Computational Linguistics)} \href{https://arxiv.org/pdf/2512.09675}{\textcolor{color1}{[PDF]}} \href{https://github.com/THU-BPM/d-TreeRPO}{\textcolor{color1}{[Code]}} 
 
@@ -132,16 +139,16 @@ A Survey on Parallel Text Generation: From Parallel Decoding to Diffusion Langua
 
 \item \textbf{Liancheng Fang}, Aiwei Liu, Henry Peng Zou, Yankai Chen, Hengrui Zhang, Zhongfen Deng, Philip S. Yu.  
 MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection.
-\textit{ICLR 2026} (\textit{International Conference on Learning Representations}) \href{https://openreview.net/pdf?id=R1QuNKyVOw}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/ICLR2026-MUSE}{\textcolor{color1}{[Code]}}  
+\textit{ICLR 2026} (\textit{International Conference on Learning Representations}) \href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/1bd9b52bef7bdf59c6382eace3510b56-Abstract-Conference.html}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/ICLR2026-MUSE}{\textcolor{color1}{[Code]}}  
 
 
-\item $\textbf{Liancheng Fang, } $\textrm{Aiwei Liu}, \textrm{Hengrui Zhang}, \textrm{Henry Peng Zou}, \textrm{Weizhi Zhang}, \textrm{Philip S. Yu}. TabGen-ICL: Residual-Aware In-Context Example Selection for Tabular Data Generation. \textit{ACL 2025 Findings (Association for Computational Linguistics)} \href{https://arxiv.org/abs/2502.16414}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/TabGEN-ICL}{\textcolor{color1}{[Code]}} 
+\item \textbf{Liancheng Fang}, \textrm{Aiwei Liu}, \textrm{Hengrui Zhang}, \textrm{Henry Peng Zou}, \textrm{Weizhi Zhang}, \textrm{Philip S. Yu}. TabGen-ICL: Residual-Aware In-Context Example Selection for Tabular Data Generation. \textit{ACL 2025 Findings (Association for Computational Linguistics)} \href{https://arxiv.org/abs/2502.16414}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/TabGEN-ICL}{\textcolor{color1}{[Code]}} 
 
-\item $\textrm{Hengrui Zhang}^\ast$, $\textbf{Liancheng Fang}^\ast$, \textrm{Qitian Wu}, \textrm{Philip S. Yu}. TabNAT: A Continuous-Discrete Joint Generative Framework for Tabular Data. ICML 2025 (\textit{International Conference on Machine Learning}) \href{https://arxiv.org/abs/2410.21523}{\textcolor{color1}{[PDF]}}\href{https://github.com/fangliancheng/TabNAT}{\textcolor{color1}{[Code]}}
+\item $\textrm{Hengrui Zhang}^\ast$, $\textbf{Liancheng Fang}^\ast$, \textrm{Qitian Wu}, \textrm{Philip S. Yu}. TabNAT: A Continuous-Discrete Joint Generative Framework for Tabular Data. \textit{ICML 2025} (\textit{International Conference on Machine Learning}) \href{https://proceedings.mlr.press/v267/zhang25t.html}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/TabNAT}{\textcolor{color1}{[Code]}}
 
-\item Aiwei Liu, Sheng Guan, Yiming Liu, Leyi Pan, Yifei Zhang, \textbf{Liancheng Fang}, Lijie Wen, Philip S. Yu, Xuming Hu. Can Watermarked LLMs be Identified by Users via Crafted Prompts? ICLR 2025 \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://arxiv.org/abs/2410.03168}{\textcolor{color1}{[PDF]}}
+\item Aiwei Liu, Sheng Guan, Yiming Liu, Leyi Pan, Yifei Zhang, \textbf{Liancheng Fang}, Lijie Wen, Philip S. Yu, Xuming Hu. Can Watermarked LLMs be Identified by Users via Crafted Prompts? \textit{ICLR 2025} \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://arxiv.org/abs/2410.03168}{\textcolor{color1}{[PDF]}}
 
-\item $\textrm{Hengrui Zhang}, \textbf{Liancheng Fang}, \textrm{Qitian Wu},\textrm{Philip S. Yu}.\ $ DiffPuter: Empowering Diffusion Models for Missing Data Imputation. ICLR 2025 \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://openreview.net/pdf?id=3fl1SENSYO}{\textcolor{color1}{[PDF]}}\href{https://github.com/hengruizhang98/DiffPuter}{\textcolor{color1}{[Code]}}
+\item Hengrui Zhang, \textbf{Liancheng Fang}, Qitian Wu, Philip S. Yu. DiffPuter: Empowering Diffusion Models for Missing Data Imputation. \textit{ICLR 2025} \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://openreview.net/pdf?id=3fl1SENSYO}{\textcolor{color1}{[PDF]}} \href{https://github.com/hengruizhang98/DiffPuter}{\textcolor{color1}{[Code]}}
 
 \end{enumerate}
 %\end{itemize}
