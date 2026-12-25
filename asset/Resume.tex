@@ -1,0 +1,216 @@
+%% start of file `template.tex'.
+%% Copyright 2006-2013 Xavier Danaux (xdanaux@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+\documentclass[11pt,a4paper,calibri]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+% modern themes
+\moderncvstyle{banking}                            % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue}                                % color options 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% character encoding
+\usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
+%\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
+
+% adjust the page margins
+\usepackage[left=0.75in,right=0.75in,top=0.60in,bottom=0.60in]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvtitlenamewidth}{10cm}           % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+%\usepackage{import}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage{xcolor}
+\definecolor{red}{RGB}{154,0,0}
+
+% personal data
+\name{Liancheng}{Fang}
+ \title{}                               % optional, remove / comment the line if not wanted
+%\address{Department of Biostatistics}{University of Wisconsin-Madison}{Madison}% optional, remove / comment the line if not wanted; the "postcode city" and and "country" arguments can be omitted or provided empty
+\phone[mobile]{+01 6084718968}                   % optional, remove / comment the line if not wanted
+% \phone[fixed]{01234 123456}                    % optional, remove / comment the line if not wanted
+% \phone[fax]{+3~(456)~789~012}                      % optional, remove / comment the line if not wanted
+\email{lfang87@uic.edu}                               % optional, remove / comment the line if not wanted
+\homepage{fangliancheng.github.io}                         % optional, remove / comment the line if not wanted
+%\extrainfo{additional information}                 % optional, remove / comment the line if not wanted
+%\photo[62pt][0.2pt]{picture}                       % optional, remove / comment the line if not wanted; '62pt' is the height the picture must be resized to, 0.2pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+%\quote{Some quote}                                 % optional, remove / comment the line if not wanted
+
+% to show numerical labels in the bibliography (default is to show no labels); only useful if you make citations in your resume
+%\makeatletter
+%\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}
+%\makeatother
+%\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}% CONSIDER REPLACING THE ABOVE BY THIS
+
+% bibliography with mutiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\newcommand*{\customcventry}[7][.25em]{
+  \begin{tabular}{@{}l} 
+    {\bfseries #4}
+  \end{tabular}
+  \hfill% move it to the right
+  \begin{tabular}{l@{}}
+     {\bfseries #5}
+  \end{tabular} \\
+  \begin{tabular}{@{}l} 
+    {\itshape #3}
+  \end{tabular}
+  \hfill% move it to the right
+  \begin{tabular}{l@{}}
+     {\itshape #2}
+  \end{tabular}
+  \ifx&#7&%
+  \else{\\%
+    \begin{minipage}{\maincolumnwidth}%
+      \small#7%
+    \end{minipage}}\fi%
+  \par\addvspace{#1}}
+
+
+\begin{document}
+%\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
+%-----       resume       ---------------------------------------------------------
+\makecvtitle
+\vspace{-20pt}
+%\small{Graduate student at University of Wisconsin-Madison pursuing a major in Mathematics, applying for M.S in Computer Science.}
+% \vspace{12pt}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+% {\textbf{Homepage:} \url{fangliancheng.github.io/\textasciitilde utkarshk}}
+
+\section{Education}
+
+\setlength\itemsep{.2em}
+\customcventry{2023 - 2027 expected}{Department of Computer Science, University of Illinois Chicago}{Ph.D. in Computer Science}{Chicago, IL}{}{Advisor: \href{https://cs.uic.edu/profiles/philip-yu/}{Philip S. Yu}}{}
+\customcventry{2019 - 2021}{Department of Biostatistics and Medical Informatics, University of Wisconsin-Madison}{M.S. in Biomedical Data Science}{Madison, WI}{}{}{}
+
+\customcventry{2018 - 2019}{Department of Mathematics, University of Wisconsin-Madison}{M.A. in Mathematics}{Madison, WI}{}{}
+
+\customcventry{2014 - 2018}{Department of Mathematics, Sun Yat-sen University}{B.S. in Mathematics and Applied Mathematics}{Guangzhou, China}{}{}
+
+\section{Professional Experience}
+
+\cventry{May 2026 -- Sep 2026}{Applied Scientist Intern}{Amazon AGI Foundations}{Santa Clara, CA}{}{%
+\cvitem{}{Research on recurrent-depth (looped) diffusion language models.}
+} 
+
+\cventry{Feb 2025 -- April 2025}{Research Intern}{Bosch Center for Artificial Intelligence}{Sunnyvale, CA}{}{%
+\cvitem{}{Research on Multimodal Large Language Models for visual grounding.}
+}
+
+% \cventry{Feb 2023 -- July 2023}{ADAS software engineer}{United Sensing Technology, INC.}{Farmington Hills, MI}{}{%
+% \cvitem{}{Worked on 3D object detection, depth estimation, and sensor fusion for autonomous driving systems.}
+% }
+
+\vspace{-10pt}
+\section{Publications}
+\begin{enumerate}
+\item $\textbf{Liancheng Fang}^\ast$, $\textrm{Zhuowei Li}^\ast$, $\textrm{Youngeun Kim}$, $\textrm{Tianchen Zhao}$, $\textrm{Rajat Koner}$, \textrm{Jiaye Wu}, \textrm{Linghan Xu}, \textrm{Xuanbai Chen}, \textrm{Xiang Xu}, \textrm{Zheng Zhang}, \textrm{Jakub Zablocki}, \textrm{Nishant Sankaran}, \textrm{Yifan Xing}.
+ALoDLM: Adaptively Looped Diffusion Language Models.
+\textit{Arxiv 2026} \href{https://arxiv.org/abs/2610.04198}{\textcolor{color1}{[PDF]}}\href{https://github.com/amazon-science/ALoDLM}{\textcolor{color1}{[Code]}}  
+
+
+\item $\textbf{Liancheng Fang}$, $\textrm{Aiwei Liu}$, $\textrm{Henry Peng Zou}$, $\textrm{Yankai Chen}$, $\textrm{Enze Ma}$, \textrm{Leyi Pan}, \textrm{Chunyu Miao}, \textrm{Wei-Chieh Huang}, \textrm{Xue Liu}, \textrm{Philip S. Yu}. 
+Locally Confident, Globally Stuck: The Quality-Exploration Dilemma in Diffusion Language Models.
+\textit{COLM 2026 (Conference on Language Modeling)} \href{https://arxiv.org/abs/2604.00375}{\textcolor{color1}{[PDF]}} 
+
+\item $\textrm{Leyi Pan}$, $\textrm{Shuchang Tao}$, $\textrm{Yunpeng Zhai}$, $\textrm{Zheyu Fu}$, $\textbf{ Liancheng Fang}$, \textrm{Minghua He}, \textrm{Lingzhe Zhang}, \textrm{Zhaoyang Liu}, \textrm{Bolin Ding}, \textrm{Aiwei Liu}, \textrm{Lijie Wen}. 
+d-TreeRPO: Towards More Reliable Policy Optimization for Diffusion Language Models.
+\textit{ACL 2026 (Association for Computational Linguistics)} \href{https://arxiv.org/pdf/2512.09675}{\textcolor{color1}{[PDF]}} \href{https://github.com/THU-BPM/d-TreeRPO}{\textcolor{color1}{[Code]}} 
+
+\item $\textrm{Lingzhe Zhang}^\ast$, $\textbf{Liancheng Fang}^\ast$, $\textrm{Chiming Duan}^\ast$, $\textrm{Minghua He}^\ast$, $\textrm{Leyi Pan}^\ast$, \textrm{Pei Xiao}, \textrm{Shiyu Huang}, \textrm{Yunpeng Zhai}, \textrm{Xuming Hu}, \textrm{Philip S. Yu}, \textrm{Aiwei Liu}. 
+A Survey on Parallel Text Generation: From Parallel Decoding to Diffusion Language Models.
+\textit{ACM Computing Surveys 2026} \href{https://arxiv.org/abs/2508.08712}{\textcolor{color1}{[PDF]}} 
+
+\item \textbf{Liancheng Fang}, Aiwei Liu, Henry Peng Zou, Yankai Chen, Hengrui Zhang, Zhongfen Deng, Philip S. Yu.  
+MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection.
+\textit{ICLR 2026} (\textit{International Conference on Learning Representations}) \href{https://openreview.net/pdf?id=R1QuNKyVOw}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/ICLR2026-MUSE}{\textcolor{color1}{[Code]}}  
+
+
+\item $\textbf{Liancheng Fang, } $\textrm{Aiwei Liu}, \textrm{Hengrui Zhang}, \textrm{Henry Peng Zou}, \textrm{Weizhi Zhang}, \textrm{Philip S. Yu}. TabGen-ICL: Residual-Aware In-Context Example Selection for Tabular Data Generation. \textit{ACL 2025 Findings (Association for Computational Linguistics)} \href{https://arxiv.org/abs/2502.16414}{\textcolor{color1}{[PDF]}} \href{https://github.com/fangliancheng/TabGEN-ICL}{\textcolor{color1}{[Code]}} 
+
+\item $\textrm{Hengrui Zhang}^\ast$, $\textbf{Liancheng Fang}^\ast$, \textrm{Qitian Wu}, \textrm{Philip S. Yu}. TabNAT: A Continuous-Discrete Joint Generative Framework for Tabular Data. ICML 2025 (\textit{International Conference on Machine Learning}) \href{https://arxiv.org/abs/2410.21523}{\textcolor{color1}{[PDF]}}\href{https://github.com/fangliancheng/TabNAT}{\textcolor{color1}{[Code]}}
+
+\item Aiwei Liu, Sheng Guan, Yiming Liu, Leyi Pan, Yifei Zhang, \textbf{Liancheng Fang}, Lijie Wen, Philip S. Yu, Xuming Hu. Can Watermarked LLMs be Identified by Users via Crafted Prompts? ICLR 2025 \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://arxiv.org/abs/2410.03168}{\textcolor{color1}{[PDF]}}
+
+\item $\textrm{Hengrui Zhang}, \textbf{Liancheng Fang}, \textrm{Qitian Wu},\textrm{Philip S. Yu}.\ $ DiffPuter: Empowering Diffusion Models for Missing Data Imputation. ICLR 2025 \textcolor{red}{[Spotlight]} (\textit{International Conference on Learning Representations}) \href{https://openreview.net/pdf?id=3fl1SENSYO}{\textcolor{color1}{[PDF]}}\href{https://github.com/hengruizhang98/DiffPuter}{\textcolor{color1}{[Code]}}
+
+\end{enumerate}
+%\end{itemize}
+\vspace{-10pt}
+
+
+% \section{Teaching Experience}
+
+% \begin{itemize}[leftmargin=0.0in]
+% \setlength\itemsep{.2em}
+
+% \cventry{Spring 2024}{CS 401:Introduction to Algorithms}{Teaching Assistant}{}{Instructor: Anastasios Sidiropoulos \ }{ \setlength{\itemindent}{0.0in} \setlength\itemsep{0.0em}
+% \item[]
+% Department of Computer Science, University of Illinois Chicago}
+% \cventry{Spring 2021}{ECE/CS 761:Mathematical Foundations of Machine Learning}{Teaching Assistant}{}{Instructor: Ramya Korlakai Vinayak \ }{ \setlength{\itemindent}{0.0in} \setlength\itemsep{0.0em}
+% \item[]
+% Department of Electrical \& Computer Engineering, University of Wisconsin-Madison}
+% \cventry{Fall 2020}{Math234:Calculus - Functions of Several Variables}{Teaching Assistant}{}{Instructor: Omer Mermelstein}{ \setlength{\itemindent}{0.0in} \setlength\itemsep{0.0em}
+% \item[]
+% Department of Mathematics, University of Wisconsin-Madison}
+% \cventry{Fall 2018}{Math714: Computational Math I}{Grader}{}{Instructor: Prof. Nan Chen}{ \setlength{\itemindent}{0.0in} \setlength\itemsep{0.0em}
+% \item[]
+% Department of Mathematics, University of Wisconsin-Madison}
+
+%\end{itemize}
+
+% \section{Technical Strengths}
+
+% \begin{itemize}[leftmargin=.2in]
+% \setlength\itemsep{.2em}
+
+% \item \textbf{Programming Languages:} Python, C/C++, Java
+% \vspace{-1pt}
+% \item \textbf{Library:} Pytorch, Jax, CUDA 
+% \vspace{-1pt}
+% \item \textbf{Others:} \LaTeX, R, Matlab, Git, GCP, MySQL
+
+% \end{itemize}
+
+% \section{Talk}
+% \begin{itemize}
+% 	\item[] Hybrid methods for well-mixed chemical reaction systems, undergraduate symposium, April 13,
+% 2018, University of Wisconsin-Madison.
+
+%   \item[] Contrastive learning for few-shot learning, Biostatistics and Medical Informatics Seminar, December 10, 2021, University of Wisconsin-Madison.
+% \end{itemize}
+
+
+\section{Academic Service}
+
+\cvitem{}{Conference Reviewer: ICML 2026 \textcolor{red}{(Silver Reviewer Award)}; NeurIPS 2025 \textcolor{red}{(Top Reviewer Award)}, 2026; ICLR 2025, 2026; AAAI 2025, 2026.}
+
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{publications}                        % 'publications' is the name of a BibTeX file
+
+% Publications from a BibTeX file using the multibib package
+%\section{Publications}
+%\nocitebook{book1,book2}
+%\bibliographystylebook{plain}
+%\bibliographybook{publications}                   % 'publications' is the name of a BibTeX file
+%\nocitemisc{misc1,misc2,misc3}
+%\bibliographystylemisc{plain}
+%\bibliographymisc{publications}                   % 'publications' is the name of a BibTeX file
+
+
+%-----       letter       ---------------------------------------------------------
+
+\end{document}
+
+
+%% end of file `template.tex'.
